@@ -1,0 +1,4 @@
+# Core has no dependencies (stdlib only). Everything below is optional.
+pyttsx3>=2.90            # speech output (Linux also needs: sudo apt install espeak-ng)
+SpeechRecognition>=3.10  # voice input (uses Google's web API for transcription)
+PyAudio>=0.2.14          # microphone access (Linux: sudo apt install portaudio19-dev python3-tk)

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Jane AI logo">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="90" y1="60" x2="430" y2="460">
+      <stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff3cc8"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#171b38"/><stop offset="1" stop-color="#080a14"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <rect x="6" y="6" width="500" height="500" rx="90" fill="none" stroke="url(#g)" stroke-width="3" opacity=".45"/>
+
+  <g filter="url(#glow)" fill="none" stroke="url(#g)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- orbit ring (broken) -->
+    <path d="M118 150 A150 150 0 0 1 394 150" stroke-width="7"/>
+    <path d="M394 270 A150 150 0 0 1 118 270" stroke-width="7"/>
+    <!-- circuit traces -->
+    <path d="M70 210 H112 L132 230" stroke-width="4" opacity=".8"/>
+    <path d="M70 246 H96" stroke-width="4" opacity=".6"/>
+    <path d="M442 210 H400 L380 230" stroke-width="4" opacity=".8"/>
+    <path d="M442 246 H416" stroke-width="4" opacity=".6"/>
+    <!-- head -->
+    <path d="M256 104 C318 104 342 150 342 206 C342 262 314 306 256 306 C198 306 170 262 170 206 C170 150 194 104 256 104 Z" fill="#0d1022" stroke-width="7"/>
+    <!-- antenna -->
+    <path d="M226 106 L226 82 L246 62" stroke-width="5"/>
+    <!-- mouth -->
+    <path d="M228 262 Q256 282 284 262" stroke-width="6"/>
+  </g>
+  <circle cx="70" cy="210" r="7" fill="#00e5ff" filter="url(#glow)"/>
+  <circle cx="96" cy="246" r="6" fill="#00e5ff" filter="url(#glow)"/>
+  <circle cx="442" cy="210" r="7" fill="#ff3cc8" filter="url(#glow)"/>
+  <circle cx="416" cy="246" r="6" fill="#ff3cc8" filter="url(#glow)"/>
+  <circle cx="248" cy="58" r="6" fill="#00e5ff" filter="url(#glow)"/>
+  <!-- eyes -->
+  <g filter="url(#glow)">
+    <ellipse cx="222" cy="196" rx="17" ry="23" fill="url(#g)"/>
+    <ellipse cx="290" cy="196" rx="17" ry="23" fill="url(#g)"/>
+  </g>
+  <circle cx="226" cy="198" r="7" fill="#080a14"/><circle cx="294" cy="198" r="7" fill="#080a14"/>
+  <circle cx="222" cy="188" r="3.5" fill="#fff"/><circle cx="290" cy="188" r="3.5" fill="#fff"/>
+
+  <!-- wordmark: JANE drawn as strokes, so no font is needed -->
+  <g filter="url(#glow)" fill="none" stroke="url(#g)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M178 366 V402 Q178 426 156 426 Q134 426 134 406"/>
+    <path d="M200 426 L222 366 L244 426 M208 406 H236"/>
+    <path d="M266 426 V366 L310 426 V366"/>
+    <path d="M376 366 H332 V426 H376 M332 396 H368"/>
+  </g>
+  <g fill="#7d84a8" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="17" letter-spacing="7" text-anchor="middle">
+    <text x="256" y="470">LOCAL · PRIVATE · AI</text>
+  </g>
+</svg>
